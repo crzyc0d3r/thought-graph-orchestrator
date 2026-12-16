@@ -1,0 +1,2 @@
+# Zero external runtime dependencies.
+# thought-graph-orchestrator uses only the Python 3.10+ standard library.
