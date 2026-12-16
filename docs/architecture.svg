@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="842" viewBox="0 0 960 842" role="img" aria-labelledby="title description">
+  <title id="title">Four parallel thought branches merge in pairs before validation and bounded refinement.</title>
+  <desc id="description">Branches A and B merge into one result, and C and D into another. Combine the two results and retain the parent links. If validation fails, use the diagnostics to refine the result and validate again. Measure graph volume and latency after success or when the refinement budget runs out.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="tree" class="glyph"><path d="M24 14v10H7v9m17-9h17v9m-17-9v9"/><rect x="17" y="3" width="14" height="11" rx="3"/><rect x="2" y="33" width="10" height="10" rx="3"/><rect x="19" y="33" width="10" height="10" rx="3"/><rect x="36" y="33" width="10" height="10" rx="3"/></g>
+    <g id="branch" class="glyph"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="40" r="5"/><circle cx="36" cy="8" r="5"/><path d="M12 13v22m24-22c0 21-24 3-24 22"/></g>
+    <g id="join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
+    <g id="search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
+    <g id="pen" class="glyph"><path d="M6 42l3-13L35 3l10 10-26 26-13 3ZM28 10l10 10M9 29l10 10M26 43h17"/></g>
+    <g id="bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="840" rx="24"/>
+  <g class="green"><path d="M480 115V124q0 10 -10 10H178q-10 0 -10 10V149" class="line"/><path d="M162 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 115V124q0 10 -10 10H386q-10 0 -10 10V149" class="line"/><path d="M370 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="violet"><path d="M480 115V124q0 10 10 10H574q10 0 10 10V149" class="line"/><path d="M578 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 115V124q0 10 10 10H782q10 0 10 10V149" class="line"/><path d="M786 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M168 265V274q0 10 10 10H258q10 0 10 10V299" class="line"/><path d="M262 295h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M376 265V274q0 10 -10 10H278q-10 0 -10 10V299" class="line"/><path d="M262 295h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M584 265V274q0 10 10 10H682q10 0 10 10V299" class="line"/><path d="M686 295h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M792 265V274q0 10 -10 10H702q-10 0 -10 10V299" class="line"/><path d="M686 295h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 397V406q0 10 10 10H470q10 0 10 10V431" class="line"/><path d="M474 427h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M692 397V406q0 10 -10 10H490q-10 0 -10 10V431" class="line"/><path d="M474 427h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 529V563" class="line"/><path d="M474 559h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 661V670q0 10 -10 10H278q-10 0 -10 10V695" class="line"/><path d="M262 691h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 661V670q0 10 10 10H682q10 0 10 10V695" class="line"/><path d="M686 691h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M70 760H48q-15 0 -15 -15V631q0 -15 15 -15H118" class="line return"/><path d="M114 610v12l11 -6Z" fill="currentColor"/><g transform="translate(33 688) rotate(-90)"><rect class="page" x="-33" y="-14" width="66" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Retry</text></g></g>
+  <g class="ink"><rect class="box" x="95" y="26" width="770" height="88" rx="34"/><circle class="well" cx="141" cy="70" r="27"/><use xlink:href="#tree" transform="translate(124 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Split the seed into four subproblems</text><text x="511" y="92" class="body" font-size="19" >Generate, score and retain the best candidate at each merge and branch.</text></g>
+  <g class="green"><rect class="box" x="73" y="158" width="190" height="106" rx="16"/><use xlink:href="#branch" transform="translate(150 172) scale(0.75)"/><text x="168" y="239" class="mini" font-size="21" >Branch A</text></g>
+  <g class="blue"><rect class="box" x="281" y="158" width="190" height="106" rx="16"/><use xlink:href="#branch" transform="translate(358 172) scale(0.75)"/><text x="376" y="239" class="mini" font-size="21" >Branch B</text></g>
+  <g class="violet"><rect class="box" x="489" y="158" width="190" height="106" rx="16"/><use xlink:href="#branch" transform="translate(566 172) scale(0.75)"/><text x="584" y="239" class="mini" font-size="21" >Branch C</text></g>
+  <g class="amber"><rect class="box" x="697" y="158" width="190" height="106" rx="16"/><use xlink:href="#branch" transform="translate(774 172) scale(0.75)"/><text x="792" y="239" class="mini" font-size="21" >Branch D</text></g>
+  <g class="green"><rect class="box" x="72" y="308" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="352" r="27"/><use xlink:href="#join" transform="translate(101 335) scale(0.71)"/><text x="299" y="348" class="title" font-size="23" >Merge A and B</text><text x="299" y="374" class="body" font-size="19" >Score and keep the best result.</text></g>
+  <g class="blue"><rect class="box" x="496" y="308" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="352" r="27"/><use xlink:href="#join" transform="translate(525 335) scale(0.71)"/><text x="723" y="348" class="title" font-size="23" >Merge C and D</text><text x="723" y="374" class="body" font-size="19" >Score and keep the best result.</text></g>
+  <g class="blue"><rect class="box" x="128" y="440" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="484" r="27"/><use xlink:href="#join" transform="translate(157 467) scale(0.71)"/><text x="511" y="480" class="title" font-size="23" >Combine both results</text><text x="511" y="506" class="body" font-size="19" >Record every parent in the reasoning graph.</text></g>
+  <g class="green"><rect class="box" x="128" y="572" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="616" r="27"/><use xlink:href="#search" transform="translate(157 599) scale(0.71)"/><text x="511" y="612" class="title" font-size="23" >Validate the synthesis</text><text x="511" y="638" class="body" font-size="19" >Attach diagnostics to the current thought.</text></g>
+  <g class="amber"><rect class="box" x="72" y="704" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="760" r="27"/><use xlink:href="#pen" transform="translate(101 743) scale(0.71)"/><text x="299" y="744" class="title" font-size="23" >Refine</text><text x="299" y="770" class="body" font-size="19" >Use the feedback while the</text><text x="299" y="794" class="body" font-size="19" >refinement budget permits.</text></g>
+  <g class="green"><rect class="box" x="496" y="704" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="760" r="27"/><use xlink:href="#bars" transform="translate(525 743) scale(0.71)"/><text x="723" y="744" class="title" font-size="23" >Analyze the graph</text><text x="723" y="770" class="body" font-size="19" >At a valid result or the limit,</text><text x="723" y="794" class="body" font-size="19" >measure volume and latency.</text></g>
+</svg>
