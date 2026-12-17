@@ -31,6 +31,7 @@ Linear prompting chains (`CoT`) and strict branching trees (`ToT`) restrict how 
 | **GoT** | Four-way split and binary `Aggregate` before refinement | $`11`$ | $`4`$ | $`2.75\times`$ |
 
 In the [four-way sorting test](tests/test_thought_graph.py), the final aggregate has one root, four split nodes, four branch winners, and two intermediate aggregates as ancestors. For $`K`$ branches, binary aggregation gives $`\mathcal{O}(K)`$ volume and $`\mathcal{O}(\log_2 K)`$ latency before refinement.
+
 ---
 
 ## GoT Execution Flow
